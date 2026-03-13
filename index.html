@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Shashwata Roy is a Computer Science graduate student at Georgia Tech working on formal verification in Lean 4, algorithms, and developer tools.">
+  <meta name="author" content="Shashwata Roy">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111318" media="(prefers-color-scheme: dark)">
+  <meta property="og:title" content="Shashwata Roy">
+  <meta property="og:description"
+    content="Computer Science graduate student at Georgia Tech. Research in Lean 4 formal verification, algorithms, and practical developer tools.">
+  <meta property="og:type" content="website">
+  <title>Shashwata Roy</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <script>
+    (function () {
+      var stored = null;
+      try {
+        stored = localStorage.getItem('portfolio-theme');
+      } catch (e) {}
+      document.documentElement.setAttribute('data-theme', stored || 'light');
+    })();
+  </script>
+</head>
+
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <header class="site-nav">
+    <div class="container nav-inner">
+      <div class="nav-left">
+        <a href="#top" class="brand">Shashwata Roy</a>
+
+        <nav class="nav-links" aria-label="Primary navigation">
+          <a href="#journey">My journey</a>
+          <a href="#projects">Projects</a>
+          <a href="#research">Research</a>
+          <a href="#recognition">Competitions</a>
+        </nav>
+      </div>
+
+      <div class="nav-right">
+        <a href="/Shashwata_Roy_CV.pdf" class="btn btn-outline btn-sm" target="_blank" rel="noopener">CV</a>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Switch theme" aria-pressed="false">
+          <svg data-icon="sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none;" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2"></path>
+            <path d="M12 20v2"></path>
+            <path d="m4.93 4.93 1.41 1.41"></path>
+            <path d="m17.66 17.66 1.41 1.41"></path>
+            <path d="M2 12h2"></path>
+            <path d="M20 12h2"></path>
+            <path d="m6.34 17.66-1.41 1.41"></path>
+            <path d="m19.07 4.93-1.41 1.41"></path>
+          </svg>
+          <svg data-icon="moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+          </svg>
+        </button>
+        <button id="menu-open" class="icon-btn menu-btn" type="button" aria-label="Open menu"
+          aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div id="drawer-backdrop" class="drawer-backdrop" aria-hidden="true"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-label="Mobile menu" aria-hidden="true">
+    <div class="drawer-top">
+      <strong>Shashwata Roy</strong>
+      <button id="menu-close" class="icon-btn" type="button" aria-label="Close menu">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    <nav class="drawer-nav">
+      <a href="#journey">My journey</a>
+      <a href="#projects">Projects</a>
+      <a href="#research">Research</a>
+      <a href="#recognition">Competitions</a>
+      <a href="/Shashwata_Roy_CV.pdf" target="_blank" rel="noopener">Download CV (PDF)</a>
+      <a href="https://github.com/RoyCoding8" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/shashwata-roy-991548226/" target="_blank" rel="noopener">LinkedIn</a>
+    </nav>
+  </aside>
+
+  <main id="main">
+    <!-- Hero Band -->
+    <section id="top" class="hero-band">
+      <div class="container">
+        <div class="hero-inner">
+          <h1>I prove things about software, and I build tools I wish existed.</h1>
+          <div class="hero-story">
+            <p>
+              I started out solving math olympiad and competitive programming problems, where an answer is either
+              provably right or it fails a test case. That habit followed me into computer science at IIT Kharagpur
+              and now into my Master's degree at Georgia Tech.
+            </p>
+            <p>
+              These days I spend my time formalizing temporal-logic refutation proofs in Lean 4, teaching graduate
+              algorithms, and writing small, opinionated developer tools when existing ones get in my way.
+            </p>
+          </div>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">See what I build</a>
+            <a href="/Shashwata_Roy_CV.pdf" class="btn btn-outline" target="_blank" rel="noopener">Read my CV</a>
+            <a href="https://github.com/RoyCoding8" class="chevron-link" target="_blank" rel="noopener">
+              GitHub <span aria-hidden="true">›</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- My Journey Band -->
+    <section id="journey" class="band">
+      <div class="container">
+        <div class="band-head">
+          <div>
+            <h2>My journey</h2>
+          </div>
+        </div>
+
+        <div class="story-grid">
+          <div class="story-prose">
+            <p>
+              My interest in computer science grew out of competitive mathematics and algorithmic programming. I liked
+              problems where intuition was never enough on its own, and you had to back every claim with a clean
+              argument. That led me to study Mathematics and Computing at IIT Kharagpur, with a minor in Computer
+              Science and Engineering.
+            </p>
+            <p>
+              During my undergrad, I kept gravitating toward work where theory directly informed how a system behaves.
+              In my first research internship at IIT Kharagpur, I used game theory and probabilistic modeling to
+              assign spatial crowdsourcing tasks under uncertainty. The following summer at the National University of
+              Singapore, I went deeper into complexity theory, studying fine-grained NP-completeness and how hardness
+              assumptions enable derandomization.
+            </p>
+            <p>
+              When I came to Georgia Tech for my Master's degree, that same preoccupation with mathematical certainty
+              pulled me into formal verification. Now that coding agents write a growing share of real software,
+              passing a few unit tests is no longer a strong guarantee. Today my research focuses on automata-based
+              refutation systems for Linear Temporal Logic over finite traces (LTLf), formalized directly in Lean 4,
+              while I also teach Graduate Algorithms (CS 6515) as a Graduate Teaching Assistant.
+            </p>
+          </div>
+
+          <aside class="story-aside" aria-label="Education summary">
+            <div class="story-aside-item">
+              <p class="story-aside-label">2025 to 2027</p>
+              <h3>Georgia Institute of Technology</h3>
+              <p>M.S. in Computer Science (Computing Systems), GPA 3.83/4.0</p>
+            </div>
+            <div class="story-aside-item">
+              <p class="story-aside-label">2021 to 2025</p>
+              <h3>IIT Kharagpur</h3>
+              <p>B.S. in Mathematics and Computing, Minor in Computer Science and Engineering, CGPA 8.71/10</p>
+            </div>
+            <div class="story-aside-item">
+              <p class="story-aside-label">Current focus</p>
+              <h3>Research interests</h3>
+              <p>Formal verification, AI-assisted theorem proving, algorithms, theoretical CS, cryptography, and reinforcement learning.</p>
+            </div>
+          </aside>
+        </div>
+
+        <div class="academic-details">
+          <div class="details-bar">
+            <h3>Coursework and tools</h3>
+            <div class="details-tabs" role="tablist" aria-label="Coursework and tools">
+              <button type="button" class="details-tab" role="tab" id="tab-grad" aria-controls="panel-grad"
+                aria-selected="true" tabindex="0">Graduate courses</button>
+              <button type="button" class="details-tab" role="tab" id="tab-cs" aria-controls="panel-cs"
+                aria-selected="false" tabindex="-1">Undergrad CS</button>
+              <button type="button" class="details-tab" role="tab" id="tab-math" aria-controls="panel-math"
+                aria-selected="false" tabindex="-1">Mathematics</button>
+              <button type="button" class="details-tab" role="tab" id="tab-tools" aria-controls="panel-tools"
+                aria-selected="false" tabindex="-1">Languages and tools</button>
+            </div>
+          </div>
+
+          <div id="panel-grad" class="course-panel" role="tabpanel" aria-labelledby="tab-grad">
+            <ul class="course-grid">
+              <li>Introduction to Graduate Algorithms</li>
+              <li>Computer Networks</li>
+              <li>Theory of Online Decision Making</li>
+              <li>High Performance Algorithm Engineering</li>
+              <li>Applied Cryptography</li>
+              <li>Programming Languages</li>
+              <li>Secure Communication Protocols</li>
+              <li>Information Security</li>
+              <li>Logic in Computer Science</li>
+              <li>Deep Reinforcement Learning</li>
+            </ul>
+          </div>
+
+          <div id="panel-cs" class="course-panel" role="tabpanel" aria-labelledby="tab-cs" hidden>
+            <ul class="course-grid">
+              <li>Programming and Data Structures (Theory and Lab)</li>
+              <li>Design and Analysis of Algorithms (Theory and Lab)</li>
+              <li>Theory of Computation</li>
+              <li>Machine Learning</li>
+              <li>Deep Learning</li>
+              <li>Natural Language Processing</li>
+            </ul>
+          </div>
+
+          <div id="panel-math" class="course-panel" role="tabpanel" aria-labelledby="tab-math" hidden>
+            <ul class="course-grid">
+              <li>Advanced Calculus</li>
+              <li>Advanced Linear Algebra</li>
+              <li>Probability and Statistics</li>
+              <li>Combinatorics and Graph Theory</li>
+              <li>Partial Differential Equations</li>
+              <li>Numerical Solutions of ODE and PDE</li>
+              <li>Applied Computational Methods</li>
+              <li>Stochastic Processes and Applications</li>
+            </ul>
+          </div>
+
+          <div id="panel-tools" class="course-panel" role="tabpanel" aria-labelledby="tab-tools" hidden>
+            <ul class="course-grid">
+              <li><strong>Languages:</strong> C++, Python, C, Rust, Kotlin</li>
+              <li><strong>Formal methods:</strong> Lean 4, TLA+, Verus, Kani</li>
+              <li><strong>Tools:</strong> Git, MCPs, LaTeX, Tauri, Jetpack Compose</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Band -->
+    <section id="projects" class="band band--tint">
+      <div class="container">
+        <div class="band-head">
+          <div>
+            <h2>Selected projects</h2>
+            <p>Each of these started from a concrete annoyance I wanted to fix properly.</p>
+          </div>
+          <a href="https://github.com/RoyCoding8" class="chevron-link" target="_blank" rel="noopener">
+            Browse all repositories <span aria-hidden="true">›</span>
+          </a>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card product-card--wide">
+            <div>
+              <p class="product-stack">Python, Lean 4, and MCP</p>
+              <h3>Verification Toolkit for Agents (vkit)</h3>
+              <p>
+                When a coding agent claims its change is safe, reviewers rarely have machine-checked proof. I built
+                vkit to connect testing, model checking, and formal verification with Lean, TLA+, Verus, and Kani. It
+                tracks verification evidence and invalidates stale results whenever source files, requirements, or
+                verifiers change, with a CLI, MCP server, and web console for CI.
+              </p>
+            </div>
+            <a href="https://github.com/RoyCoding8/vkit" class="chevron-link" target="_blank" rel="noopener">
+              View on GitHub <span aria-hidden="true">›</span>
+            </a>
+          </article>
+
+          <article class="product-card product-card--wide">
+            <div>
+              <p class="product-stack">Rust and Tauri v2</p>
+              <h3>Orbit</h3>
+              <p>
+                Using multiple CLI coding agents meant keeping track of scattered JSON, TOML, Markdown, and SQLite
+                files by hand. Orbit is a local desktop app that edits configuration, skills, memories, MCP servers,
+                hooks, backups, and chat archives across 9 CLI agents in their native on-disk formats, using atomic
+                writes and version history.
+              </p>
+            </div>
+            <a href="https://github.com/RoyCoding8/Orbit" class="chevron-link" target="_blank" rel="noopener">
+              View on GitHub <span aria-hidden="true">›</span>
+            </a>
+          </article>
+
+          <article class="product-card">
+            <div>
+              <p class="product-stack">Kotlin, Jetpack Compose, and Android</p>
+              <h3>SplitSmart</h3>
+              <p>
+                An offline-first Android expense app published on F-Droid. It uses subset-sum optimization with a
+                greedy fallback to minimize group debt transfers and largest-remainder allocation so split bills never
+                lose cents to rounding.
+              </p>
+            </div>
+            <a href="https://github.com/RoyCoding8/SplitSmart" class="chevron-link" target="_blank" rel="noopener">
+              View on GitHub <span aria-hidden="true">›</span>
+            </a>
+          </article>
+
+          <article class="product-card">
+            <div>
+              <p class="product-stack">Python and Terminal UI</p>
+              <h3>Claudex</h3>
+              <p>
+                A terminal launcher and standard-library local router for Claude Code and Codex. It sits in front of
+                CLIProxyAPI to pool providers behind one model name with weighted routing, retries, and cooldowns,
+                covered by 526 cross-platform tests.
+              </p>
+            </div>
+            <a href="https://github.com/RoyCoding8/Claudex" class="chevron-link" target="_blank" rel="noopener">
+              View on GitHub <span aria-hidden="true">›</span>
+            </a>
+          </article>
+
+          <article class="product-card">
+            <div>
+              <p class="product-stack">Python and PySide6</p>
+              <h3>FFmpeg GUI</h3>
+              <p>
+                A desktop app for building FFmpeg commands visually from a media queue without memorizing flags. Pick
+                containers, codecs, trims, or stream copies, and export clean .sh or .bat scripts to run with your own
+                FFmpeg binary.
+              </p>
+            </div>
+            <a href="https://github.com/RoyCoding8/FFmpeg-GUI" class="chevron-link" target="_blank" rel="noopener">
+              View on GitHub <span aria-hidden="true">›</span>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research Band (Unified Theme) -->
+    <section id="research" class="band">
+      <div class="container">
+        <div class="band-head">
+          <div>
+            <h2>Research and teaching</h2>
+            <p>Formal proof systems in Lean 4, fine-grained complexity, and algorithmic task assignment.</p>
+          </div>
+        </div>
+
+        <div class="research-grid">
+          <article class="research-card">
+            <div>
+              <p class="research-meta">October 2026 to present</p>
+              <h3>LTLf unsatisfiability in Lean 4</h3>
+              <p class="research-place">Georgia Institute of Technology</p>
+              <p>
+                I am building an automata-based refutation system for Linear Temporal Logic over finite traces using
+                temporal-state representations and bounded path splitting. I formalized the automaton construction,
+                decision procedure, and soundness and completeness proofs in Lean 4, and analyzed the polynomial-space
+                complexity of the decision algorithm.
+              </p>
+            </div>
+            <div class="research-links">
+              <span class="research-place" style="margin: 0;">Graduate research</span>
+            </div>
+          </article>
+
+          <article class="research-card">
+            <div>
+              <p class="research-meta">May to July 2024</p>
+              <h3>Fine-grained complexity and derandomization</h3>
+              <p class="research-place">National University of Singapore</p>
+              <p>
+                I studied one-sided-error probabilistic success probabilities across NP-complete problems, comparing
+                HAMPATH and 3-SAT through linear-size reductions, and worked through pseudorandom generators, hitting
+                set generators, and hardness-based derandomization.
+              </p>
+            </div>
+            <div class="research-links">
+              <a href="https://www.dropbox.com/scl/fi/49cehr61llzi9l49fylei/NUS_intern.pdf?rlkey=v7fhslfdoajvlo5arsjily1x2&st=2y1jcj2j&dl=0"
+                class="chevron-link" target="_blank" rel="noopener">
+                Read report (PDF) <span aria-hidden="true">›</span>
+              </a>
+            </div>
+          </article>
+
+          <article class="research-card">
+            <div>
+              <p class="research-meta">May to July 2023</p>
+              <h3>Game-theoretic spatial crowdsourcing</h3>
+              <p class="research-place">IIT Kharagpur</p>
+              <p>
+                I built a Python task-assignment system under geospatial, skill, and budget constraints using
+                game-theoretic and conflict-aware greedy algorithms. Uncertain worker skills were modeled
+                probabilistically and benchmarked for assignment yield, runtime, and satisfaction against baselines.
+              </p>
+            </div>
+            <div class="research-links">
+              <a href="https://www.dropbox.com/scl/fi/9srb9qlg4n3yjqmmuqejg/IITKGP_intern.pdf?rlkey=uf81uqn8wp3jbpmamxrijiytg&st=9e0z23v9&dl=0"
+                class="chevron-link" target="_blank" rel="noopener">
+                Report <span aria-hidden="true">›</span>
+              </a>
+              <a href="https://github.com/RoyCoding8/Game-theoretic-approach-to-the-SATA-problem"
+                class="chevron-link" target="_blank" rel="noopener">
+                GitHub <span aria-hidden="true">›</span>
+              </a>
+              <a href="https://gitlab.com/RoyCoding8/Game-theoretic-approach-to-the-SATA-problem"
+                class="chevron-link" target="_blank" rel="noopener">
+                GitLab <span aria-hidden="true">›</span>
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="teaching-strip">
+          <div>
+            <strong>Graduate Teaching Assistant, Georgia Tech</strong>
+            <p>CS 6515 Introduction to Graduate Algorithms: office hours and grading for algorithm design and analysis.</p>
+          </div>
+          <span class="research-meta" style="margin: 0;">August 2026 to present</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Competitions & Recognition Band -->
+    <section id="recognition" class="band band--tint">
+      <div class="container">
+        <div class="band-head">
+          <div>
+            <h2>Competitions and honors</h2>
+            <p>Algorithmic programming contests, national engineering exams, and math olympiads.</p>
+          </div>
+        </div>
+
+        <div class="highlight-grid">
+          <div class="highlight-card">
+            <p class="highlight-num">Rating 2151</p>
+            <h3>Codeforces</h3>
+            <p>Handle: <a href="https://codeforces.com/profile/roycf123" target="_blank" rel="noopener">roycf123</a></p>
+          </div>
+
+          <div class="highlight-card">
+            <p class="highlight-num">Global Rank 1</p>
+            <h3>CodeChef August Long 2023</h3>
+            <p>Division 1 (5-star and above), rating 2006 (<a href="https://www.codechef.com/users/royxd123" target="_blank" rel="noopener">royxd123</a>).</p>
+          </div>
+
+          <div class="highlight-card">
+            <p class="highlight-num">Finalist</p>
+            <h3>M(IT)² 2026 Spring Invitational</h3>
+            <p>MIT Informatics Tournament.</p>
+          </div>
+
+          <div class="highlight-card">
+            <p class="highlight-num">AIR 715</p>
+            <h3>JEE Main 2021</h3>
+            <p>99.97th percentile among roughly 1 million candidates.</p>
+          </div>
+
+          <div class="highlight-card">
+            <p class="highlight-num">AIR 1311</p>
+            <h3>JEE Advanced 2021</h3>
+            <p>Among roughly 150,000 candidates.</p>
+          </div>
+
+          <div class="highlight-card">
+            <p class="highlight-num">INMO 2019</p>
+            <h3>Mathematical Olympiad</h3>
+            <p>Qualified for INMO after placing Rank 20 in RMO Maharashtra.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>Shashwata Roy</h3>
+          <p>
+            Computer Science graduate student at Georgia Tech working on formal verification, algorithms, and
+            developer tools.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Projects</h3>
+          <ul>
+            <li><a href="https://github.com/RoyCoding8/vkit" target="_blank" rel="noopener">Verification Toolkit (vkit)</a></li>
+            <li><a href="https://github.com/RoyCoding8/Orbit" target="_blank" rel="noopener">Orbit</a></li>
+            <li><a href="https://github.com/RoyCoding8/SplitSmart" target="_blank" rel="noopener">SplitSmart</a></li>
+            <li><a href="https://github.com/RoyCoding8/Claudex" target="_blank" rel="noopener">Claudex</a></li>
+            <li><a href="https://github.com/RoyCoding8/FFmpeg-GUI" target="_blank" rel="noopener">FFmpeg GUI</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Research</h3>
+          <ul>
+            <li><a href="#research">Georgia Tech LTLf and Lean 4</a></li>
+            <li><a href="https://www.dropbox.com/scl/fi/49cehr61llzi9l49fylei/NUS_intern.pdf?rlkey=v7fhslfdoajvlo5arsjily1x2&st=2y1jcj2j&dl=0" target="_blank" rel="noopener">NUS Complexity Report</a></li>
+            <li><a href="https://www.dropbox.com/scl/fi/9srb9qlg4n3yjqmmuqejg/IITKGP_intern.pdf?rlkey=uf81uqn8wp3jbpmamxrijiytg&st=9e0z23v9&dl=0" target="_blank" rel="noopener">IIT Kharagpur Report</a></li>
+            <li><a href="/Shashwata_Roy_CV.pdf" target="_blank" rel="noopener">Curriculum Vitae (PDF)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Contact</h3>
+          <ul>
+            <li><a href="mailto:royshashwata8@gmail.com">royshashwata8@gmail.com</a></li>
+            <li><a href="tel:+14703571664">+1 470-357-1664</a></li>
+            <li><a href="https://github.com/RoyCoding8" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://gitlab.com/RoyCoding8" target="_blank" rel="noopener">GitLab</a></li>
+            <li><a href="https://www.linkedin.com/in/shashwata-roy-991548226/" target="_blank" rel="noopener">LinkedIn</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-base">
+        <span>&copy; 2026 Shashwata Roy</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
